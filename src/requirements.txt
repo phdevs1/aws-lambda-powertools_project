@@ -1,0 +1,9 @@
+requests
+aws-lambda-powertools
+aws-xray-sdk
+SQLAlchemy
+psycopg2-binary
+pydantic
+python-dotenv
+pydantic-settings
+pydantic[email]
